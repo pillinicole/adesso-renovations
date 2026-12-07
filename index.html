@@ -349,6 +349,14 @@ figcaption strong { color: var(--ink); font-weight: 600; }
   .gallery .feature .photo { flex: none; aspect-ratio: 4 / 5; }
 }
 
+/* Single architectural niche project banner */
+#projects .project-showcase { display: block; margin-top: clamp(1.5rem, 4vw, 3rem); }
+#projects .project-banner { padding: clamp(.65rem, 2vw, 1.5rem); background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 4px; }
+#projects .project-banner .photo { display: block; aspect-ratio: auto; background: #292929; }
+#projects .project-banner .photo img { display: block; width: 100%; height: auto; object-fit: contain; }
+#projects .project-banner figcaption { margin: 0; padding: 1rem .25rem .25rem; }
+#projects .project-banner figcaption strong { font-size: clamp(1rem, 2vw, 1.35rem); }
+
 /* Process (a real sequence, so it's numbered) */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3rem; counter-reset: step; list-style: none; padding: 0; }
 .steps li { counter-increment: step; border-top: 2px solid var(--ink); padding-top: 1rem; }
@@ -596,24 +604,10 @@ textarea { min-height: 140px; resize: vertical; }
   <section id="projects" class="projects">
     <div class="wrap">
       <h2><span data-l="en">Recent projects</span><span data-l="fr">Projets récents</span></h2>
-      <div class="gallery">
-        <!-- To add a project: copy a <figure>…</figure> block, change the photo and caption.
-             The figure with class="feature" is the big one on the left. -->
-        <figure class="feature">
-          <div class="photo"><img src="images/kitchen.jpg" data-en-alt="Basement kitchen with white shaker cabinets and wide-plank floors" data-fr-alt="Cuisine au sous-sol avec armoires blanches de style shaker et plancher à larges lattes" alt="Basement kitchen with white shaker cabinets and wide-plank floors"></div>
-          <figcaption><strong><span data-l="en">Basement Kitchen</span><span data-l="fr">Cuisine au sous-sol</span></strong> — Saint-Lazare</figcaption>
-        </figure>
-        <figure>
-          <div class="photo"><img src="images/basement-framing.jpg" data-en-alt="Framing, insulation and plumbing rough-in in a basement" data-fr-alt="Charpente, isolation et plomberie brute dans un sous-sol" alt="Framing, insulation and plumbing rough-in in a basement" loading="lazy"></div>
-          <figcaption><strong><span data-l="en">Basement Framing and Rough-In</span><span data-l="fr">Charpente et installations brutes au sous-sol</span></strong> — Saint-Lazare</figcaption>
-        </figure>
-        <figure>
-          <div class="photo"><img src="images/under-slab-plumbing.jpg" data-en-alt="Concrete slab opened up to run new drain lines" data-fr-alt="Dalle de béton ouverte pour installer de nouveaux drains" alt="Concrete slab opened up to run new drain lines" loading="lazy"></div>
-          <figcaption><strong><span data-l="en">Under-Slab Plumbing for Bathroom</span><span data-l="fr">Plomberie sous la dalle pour salle de bain</span></strong> — Saint-Lazare</figcaption>
-        </figure>
-        <figure>
-          <div class="photo panoramic"><img src="images/fireplace-before-after.webp" data-en-alt="Before and after renovation of a living room fireplace wall with built-in display niches and accent lighting" data-fr-alt="Avant et après la rénovation d’un mur de foyer au salon avec niches intégrées et éclairage d’accentuation" alt="Before and after renovation of a living room fireplace wall with built-in display niches and accent lighting" loading="lazy"></div>
-          <figcaption><strong><span data-l="en">Fireplace Feature Wall &amp; Built-In Shelving</span><span data-l="fr">Mur décoratif de foyer et niches intégrées</span></strong></figcaption>
+      <div class="gallery project-showcase">
+        <figure class="project-banner">
+          <div class="photo"><img src="images/fireplace-before-after.webp" data-en-alt="Before and after renovation of a living room fireplace wall with built-in display niches and accent lighting" data-fr-alt="Avant et après la rénovation d’un mur de foyer au salon avec niches intégrées et éclairage d’accentuation" alt="Before and after renovation of a living room fireplace wall with built-in display niches and accent lighting" loading="lazy"></div>
+          <figcaption><strong><span data-l="en">Architectural Niche — Before &amp; After</span><span data-l="fr">Niche architecturale — Avant et après</span></strong></figcaption>
         </figure>
       </div>
     </div>
